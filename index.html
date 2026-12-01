@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cloud Emulation Demo</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        max-width: 800px;
+        margin: 40px auto;
+        padding: 0 16px;
+        line-height: 1.6;
+        color: #222;
+      }
+      header {
+        border-bottom: 3px solid #0b5cad;
+        margin-bottom: 24px;
+      }
+      h1 {
+        color: #0b5cad;
+        margin-bottom: 4px;
+      }
+      h2 {
+        color: #333;
+      }
+      footer {
+        margin-top: 32px;
+        font-size: 0.9em;
+        color: #666;
+        border-top: 1px solid #ccc;
+        padding-top: 8px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Cloud Emulation Demo</h1>
+      <p>7COM2008 Wireless, Mobile and Cloud Networking</p>
+    </header>
+
+    <h2>About this site</h2>
+    <p>
+      This is a simple static website hosted on Render.com. It is accessed from
+      host H1 inside a Mininet emulation using a terminal browser.
+    </p>
+
+    <h2>Network path</h2>
+    <ul>
+      <li>H1 and H2 connect to Switch 1</li>
+      <li>Switch 1 connects to Switch 2, then Switch 3</li>
+      <li>Switch 3 connects to the cloud through NAT</li>
+    </ul>
+
+    <h2>Technology used</h2>
+    <ul>
+      <li>Mininet for network emulation</li>
+      <li>GitHub for source code</li>
+      <li>Render.com for static site hosting</li>
+    </ul>
+  </body>
+</html>
